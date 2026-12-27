@@ -52,6 +52,8 @@ def hazir_mi(kap):
 
 def kapsayici(g):
     ortak = {'media_type': 'REELS', 'caption': g['aciklama'], 'share_to_feed': 'true', 'thumb_offset': str(g.get('kapak_ms', 0))}
+    if g.get('ses_id'):   # Instagram ses kutuphanesinden sarki, bastan calar
+        ortak['audio_configuration'] = json.dumps({'audio_id': str(g['ses_id']), 'audio_volume': 100, 'video_volume': 0})
     depo = os.environ.get('GITHUB_REPOSITORY')
     if depo:   # 1. yol: Meta videoyu herkese acik depodan ceker
         adres = f"https://raw.githubusercontent.com/{depo}/{os.environ.get('GITHUB_SHA', 'main')}/{urllib.parse.quote(g['dosya'])}"
