@@ -7,7 +7,7 @@ on:
       mod:
         description: 'test: sadece baglantiyi dener. yayinla: onayli ve saati gelmis reelsi paylasir.'
         type: choice
-        options: [test, yayinla]
+        options: [test, erisim, yayinla]
         default: test
 permissions:
   contents: write
@@ -24,7 +24,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MOD: ${{ inputs.mod }}
         run: |
-          if [ "$MOD" = "test" ]; then python3 yayinla.py test; else python3 yayinla.py; fi
+          if [ "$MOD" = "test" ]; then python3 yayinla.py test; elif [ "$MOD" = "erisim" ]; then python3 erisim.py; else python3 yayinla.py; fi
       - name: Kaydet
         if: always()
         run: |
