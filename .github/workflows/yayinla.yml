@@ -1,0 +1,38 @@
+name: Reels yayinla
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: 'test: sadece baglantiyi dener. yayinla: onayli ve saati gelmis reelsi paylasir.'
+        type: choice
+        options: [test, yayinla]
+        default: test
+permissions:
+  contents: write
+concurrency:
+  group: yayinla
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Calistir
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MOD: ${{ inputs.mod }}
+        run: |
+          if [ "$MOD" = "test" ]; then python3 yayinla.py test; else python3 yayinla.py; fi
+      - name: Kaydet
+        if: always()
+        run: |
+          [ -f yayinlananlar.json ] || exit 0
+          git add yayinlananlar.json
+          git diff --cached --quiet && exit 0
+          git config user.name "orise-bot"
+          git config user.email "orise-bot@users.noreply.github.com"
+          git commit -m "Paylasim kaydi"
+          git pull --rebase
+          git push
