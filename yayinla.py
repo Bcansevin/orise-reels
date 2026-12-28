@@ -105,9 +105,10 @@ def main():
         if g['id'] in kayit or g.get('onay') is not True or saat > simdi:
             print(f"{g['id']}: {'paylasildi' if g['id'] in kayit else 'onay bekliyor' if g.get('onay') is not True else 'saati bekleniyor'} ({g['saat']})")
             continue
-        if simdi - saat > GEC:
-            print(f"{g['id']}: saati {GEC} den fazla gecmis, paylasilmadi. takvim.json'da saati guncelle.")
-            sorun = True
+        gec = timedelta(hours=5) if g.get('tur') == 'hikaye' else GEC
+        if simdi - saat > gec:
+            print(f"{g['id']}: saati {gec} den fazla gecmis, paylasilmadi. takvim.json'da saati guncelle.")
+            sorun = sorun or g.get('tur') != 'hikaye'
             continue
         anahtar_kontrol()
         hikaye, gonderildi = g.get('tur') == 'hikaye', False
