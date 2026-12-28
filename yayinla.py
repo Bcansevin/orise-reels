@@ -50,6 +50,15 @@ def hazir_mi(kap):
     return False
 
 
+def hikaye_kapsayici(g):
+    depo = os.environ.get('GITHUB_REPOSITORY', 'Bcansevin/orise-reels')
+    adres = f"https://raw.githubusercontent.com/{depo}/{os.environ.get('GITHUB_SHA', 'main')}/{urllib.parse.quote(g['dosya'])}"
+    k = istek(f'{IG_ID}/media', {'media_type': 'STORIES', 'image_url': adres})['id']
+    if not hazir_mi(k):
+        raise Hata('hikaye hazirlanamadi')
+    return k
+
+
 def kapsayici(g):
     ortak = {'media_type': 'REELS', 'caption': g['aciklama'], 'share_to_feed': 'true', 'thumb_offset': str(g.get('kapak_ms', 0))}
     if g.get('ses_id'):   # Instagram ses kutuphanesinden sarki, bastan calar
@@ -101,9 +110,14 @@ def main():
             sorun = True
             continue
         anahtar_kontrol()
+        hikaye, gonderildi = g.get('tur') == 'hikaye', False
         try:
-            m = zaten_var(g)
-            if not m:
+            m = None if hikaye else zaten_var(g)
+            if hikaye:   # hikayede aciklama yok: yayin istegi yalnizca bir kez atilir
+                k = hikaye_kapsayici(g)
+                gonderildi = True
+                m = istek(f'{IG_ID}/media_publish', {'creation_id': k})['id']
+            elif not m:
                 k = kapsayici(g)
                 m = zaten_var(g) or istek(f'{IG_ID}/media_publish', {'creation_id': k})['id']
             kayit[g['id']] = {'medya': m, 'zaman': datetime.now(TZ).isoformat(timespec='seconds')}
@@ -112,6 +126,9 @@ def main():
         except (Hata, OSError, KeyError) as e:
             print(f"{g['id']}: {e}")
             sorun = True
+            if gonderildi:   # sonuc belirsiz: cift paylasim olmasin diye bir daha denenmez
+                kayit[g['id']] = {'medya': 'belirsiz', 'zaman': datetime.now(TZ).isoformat(timespec='seconds')}
+                json.dump(kayit, open(KAYIT, 'w', encoding='utf-8'), indent=1)
     sys.exit(1 if sorun else 0)
 
 
