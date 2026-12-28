@@ -1,13 +1,5 @@
 [
   {
-    "id": "reels-1",
-    "onay": true,
-    "saat": "2026-12-28 07:00",
-    "dosya": "videolar/orise-reels-1.mp4",
-    "kapak_ms": 4300,
-    "aciklama": "Ayakkabı tamam. Sıra sende 👀\n\nHızlanmak için 4 şey:\n1️⃣ Düzenli koş\n2️⃣ Çoğu koşunu yavaş koş\n3️⃣ Haftada bir gün hızlan\n4️⃣ Güçlen ve uyu\n\nAyakkabıyı alıp hâlâ yavaş olan o arkadaşını etiketle 👟\n\nBeraber koşalım, kayıt linki bio'da 🟠\n\n#koşu #koşukulübü #istanbulkoşu #oriserunclub"
-  },
-  {
     "id": "reels-2",
     "onay": true,
     "saat": "2026-12-28 00:20",
@@ -17,136 +9,144 @@
     "aciklama": "Taksi 400 lira yazacaktı, biz de ısındık 🚕❌\n\nEve dönüş: Strava'da \"akşam koşusu\" 🏃‍♀️🏃‍♂️\nKombin: dışarı çıkmalık. Pace: bize sorma.\n\nGece sonunda \"koşarak dönelim\" diyen o arkadaşını etiketle 👇\n\n@orisecommunity\n\n#runclub #koşukulübü #strava #taksim #oriserunclub"
   },
   {
+    "id": "reels-1",
+    "onay": true,
+    "saat": "2026-12-28 07:00",
+    "dosya": "videolar/orise-reels-1.mp4",
+    "kapak_ms": 4300,
+    "aciklama": "Ayakkabı tamam. Sıra sende 👀\n\nHızlanmak için 4 şey:\n1️⃣ Düzenli koş\n2️⃣ Çoğu koşunu yavaş koş\n3️⃣ Haftada bir gün hızlan\n4️⃣ Güçlen ve uyu\n\nAyakkabıyı alıp hâlâ yavaş olan o arkadaşını etiketle 👟\n\nBeraber koşalım, kayıt linki bio'da 🟠\n\n#koşu #koşukulübü #istanbulkoşu #oriserunclub"
+  },
+  {
     "id": "hikaye-paz-2027-01-03",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-02 18:30",
+    "saat": "2027-01-02 12:00",
     "dosya": "hikayeler/paz-2027-01-03.jpg"
   },
   {
     "id": "hikaye-car-2027-01-06",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-05 18:30",
+    "saat": "2027-01-05 15:00",
     "dosya": "hikayeler/car-2027-01-06.jpg"
   },
   {
     "id": "hikaye-int-2027-01-08",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-08 12:00",
+    "saat": "2027-01-07 14:00",
     "dosya": "hikayeler/int-2027-01-08.jpg"
   },
   {
     "id": "hikaye-paz-2027-01-10",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-09 18:30",
+    "saat": "2027-01-09 12:00",
     "dosya": "hikayeler/paz-2027-01-10.jpg"
   },
   {
     "id": "hikaye-car-2027-01-13",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-12 18:30",
+    "saat": "2027-01-12 15:00",
     "dosya": "hikayeler/car-2027-01-13.jpg"
   },
   {
     "id": "hikaye-paz-2027-01-17",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-16 18:30",
+    "saat": "2027-01-16 12:00",
     "dosya": "hikayeler/paz-2027-01-17.jpg"
   },
   {
     "id": "hikaye-car-2027-01-20",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-19 18:30",
+    "saat": "2027-01-19 15:00",
     "dosya": "hikayeler/car-2027-01-20.jpg"
   },
   {
     "id": "hikaye-int-2027-01-22",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-22 12:00",
+    "saat": "2027-01-21 14:00",
     "dosya": "hikayeler/int-2027-01-22.jpg"
   },
   {
     "id": "hikaye-paz-2027-01-24",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-23 18:30",
+    "saat": "2027-01-23 12:00",
     "dosya": "hikayeler/paz-2027-01-24.jpg"
   },
   {
     "id": "hikaye-car-2027-01-27",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-26 18:30",
+    "saat": "2027-01-26 15:00",
     "dosya": "hikayeler/car-2027-01-27.jpg"
   },
   {
     "id": "hikaye-paz-2027-01-31",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-01-30 18:30",
+    "saat": "2027-01-30 12:00",
     "dosya": "hikayeler/paz-2027-01-31.jpg"
   },
   {
     "id": "hikaye-car-2027-02-03",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-02 18:30",
+    "saat": "2027-02-02 15:00",
     "dosya": "hikayeler/car-2027-02-03.jpg"
   },
   {
     "id": "hikaye-int-2027-02-05",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-05 12:00",
+    "saat": "2027-02-04 14:00",
     "dosya": "hikayeler/int-2027-02-05.jpg"
   },
   {
     "id": "hikaye-paz-2027-02-07",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-06 18:30",
+    "saat": "2027-02-06 12:00",
     "dosya": "hikayeler/paz-2027-02-07.jpg"
   },
   {
     "id": "hikaye-car-2027-02-10",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-09 18:30",
+    "saat": "2027-02-09 15:00",
     "dosya": "hikayeler/car-2027-02-10.jpg"
   },
   {
     "id": "hikaye-paz-2027-02-14",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-13 18:30",
+    "saat": "2027-02-13 12:00",
     "dosya": "hikayeler/paz-2027-02-14.jpg"
   },
   {
     "id": "hikaye-car-2027-02-17",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-16 18:30",
+    "saat": "2027-02-16 15:00",
     "dosya": "hikayeler/car-2027-02-17.jpg"
   },
   {
     "id": "hikaye-int-2027-02-19",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-19 12:00",
+    "saat": "2027-02-18 14:00",
     "dosya": "hikayeler/int-2027-02-19.jpg"
   },
   {
     "id": "hikaye-paz-2027-02-21",
     "tur": "hikaye",
     "onay": false,
-    "saat": "2027-02-20 18:30",
+    "saat": "2027-02-20 12:00",
     "dosya": "hikayeler/paz-2027-02-21.jpg"
   }
 ]
