@@ -1,167 +1,183 @@
 [
-  {
-    "id": "reels-2",
-    "onay": true,
-    "saat": "2026-12-28 00:20",
-    "dosya": "videolar/orise-reels-2.mp4",
-    "kapak_ms": 7750,
-    "ses_id": "1010921223764498",
-    "aciklama": "Taksi 400 lira yazacaktı, biz de ısındık 🚕❌\n\nEve dönüş: Strava'da \"akşam koşusu\" 🏃‍♀️🏃‍♂️\nKombin: dışarı çıkmalık. Pace: bize sorma.\n\nGece sonunda \"koşarak dönelim\" diyen o arkadaşını etiketle 👇\n\n@orisecommunity\n\n#runclub #koşukulübü #strava #taksim #oriserunclub"
-  },
-  {
-    "id": "reels-1",
-    "onay": true,
-    "saat": "2026-12-28 07:00",
-    "dosya": "videolar/orise-reels-1.mp4",
-    "kapak_ms": 4300,
-    "aciklama": "Ayakkabı tamam. Sıra sende 👀\n\nHızlanmak için 4 şey:\n1️⃣ Düzenli koş\n2️⃣ Çoğu koşunu yavaş koş\n3️⃣ Haftada bir gün hızlan\n4️⃣ Güçlen ve uyu\n\nAyakkabıyı alıp hâlâ yavaş olan o arkadaşını etiketle 👟\n\nBeraber koşalım, kayıt linki bio'da 🟠\n\n#koşu #koşukulübü #istanbulkoşu #oriserunclub"
-  },
-  {
-    "id": "reels-3",
-    "onay": true,
-    "saat": "2027-01-01 13:00",
-    "dosya": "videolar/orise-reels-3.mp4",
-    "kapak_ms": 1000,
-    "aciklama": "\"Azıcık yedim\" diyenler burada mı? 👀🍗\n\n8 Ocak'ta bırakmamak için:\n1️⃣ Küçük başla\n2️⃣ 4 dk koş, 1 dk yürü\n3️⃣ Yalnız koşma\n\nİlk koşu 3 Ocak Pazar 09.30, Kalamış. Yeni başlayan grubumuz hazır 🧡\n\n\"Pazartesi başlıyorum\" diyen o arkadaşını etiketle 👇\nKayıt linki bio'da\n\n@orisecommunity\n\n#koşu #koşukulübü #yeniyıl #istanbulkoşu #oriserunclub"
-  },
-  {
-    "id": "hikaye-ozel-2026-12-30",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2026-12-29 20:00",
-    "dosya": "hikayeler/ozel-2026-12-30.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-01-03",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-02 10:00",
-    "dosya": "hikayeler/paz-2027-01-03.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-01-06",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-05 20:00",
-    "dosya": "hikayeler/car-2027-01-06.jpg"
-  },
-  {
-    "id": "hikaye-int-2027-01-08",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-07 19:00",
-    "dosya": "hikayeler/int-2027-01-08.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-01-10",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-09 10:00",
-    "dosya": "hikayeler/paz-2027-01-10.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-01-13",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-12 20:00",
-    "dosya": "hikayeler/car-2027-01-13.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-01-17",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-16 10:00",
-    "dosya": "hikayeler/paz-2027-01-17.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-01-20",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-19 20:00",
-    "dosya": "hikayeler/car-2027-01-20.jpg"
-  },
-  {
-    "id": "hikaye-int-2027-01-22",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-21 19:00",
-    "dosya": "hikayeler/int-2027-01-22.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-01-24",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-23 10:00",
-    "dosya": "hikayeler/paz-2027-01-24.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-01-27",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-26 20:00",
-    "dosya": "hikayeler/car-2027-01-27.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-01-31",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-01-30 10:00",
-    "dosya": "hikayeler/paz-2027-01-31.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-02-03",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-02 20:00",
-    "dosya": "hikayeler/car-2027-02-03.jpg"
-  },
-  {
-    "id": "hikaye-int-2027-02-05",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-04 19:00",
-    "dosya": "hikayeler/int-2027-02-05.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-02-07",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-06 10:00",
-    "dosya": "hikayeler/paz-2027-02-07.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-02-10",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-09 20:00",
-    "dosya": "hikayeler/car-2027-02-10.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-02-14",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-13 10:00",
-    "dosya": "hikayeler/paz-2027-02-14.jpg"
-  },
-  {
-    "id": "hikaye-car-2027-02-17",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-16 20:00",
-    "dosya": "hikayeler/car-2027-02-17.jpg"
-  },
-  {
-    "id": "hikaye-int-2027-02-19",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-18 19:00",
-    "dosya": "hikayeler/int-2027-02-19.jpg"
-  },
-  {
-    "id": "hikaye-paz-2027-02-21",
-    "tur": "hikaye",
-    "onay": true,
-    "saat": "2027-02-20 10:00",
-    "dosya": "hikayeler/paz-2027-02-21.jpg"
-  }
+ {
+  "id": "reels-2",
+  "onay": true,
+  "saat": "2026-12-28 00:20",
+  "dosya": "videolar/orise-reels-2.mp4",
+  "kapak_ms": 7750,
+  "ses_id": "1010921223764498",
+  "aciklama": "Taksi 400 lira yazacaktı, biz de ısındık 🚕❌\n\nEve dönüş: Strava'da \"akşam koşusu\" 🏃‍♀️🏃‍♂️\nKombin: dışarı çıkmalık. Pace: bize sorma.\n\nGece sonunda \"koşarak dönelim\" diyen o arkadaşını etiketle 👇\n\n@orisecommunity\n\n#runclub #koşukulübü #strava #taksim #oriserunclub"
+ },
+ {
+  "id": "reels-1",
+  "onay": true,
+  "saat": "2026-12-28 07:00",
+  "dosya": "videolar/orise-reels-1.mp4",
+  "kapak_ms": 4300,
+  "aciklama": "Ayakkabı tamam. Sıra sende 👀\n\nHızlanmak için 4 şey:\n1️⃣ Düzenli koş\n2️⃣ Çoğu koşunu yavaş koş\n3️⃣ Haftada bir gün hızlan\n4️⃣ Güçlen ve uyu\n\nAyakkabıyı alıp hâlâ yavaş olan o arkadaşını etiketle 👟\n\nBeraber koşalım, kayıt linki bio'da 🟠\n\n#koşu #koşukulübü #istanbulkoşu #oriserunclub"
+ },
+ {
+  "id": "reels-3",
+  "onay": true,
+  "saat": "2027-01-01 13:00",
+  "dosya": "videolar/orise-reels-3.mp4",
+  "kapak_ms": 1000,
+  "aciklama": "\"Azıcık yedim\" diyenler burada mı? 👀🍗\n\n8 Ocak'ta bırakmamak için:\n1️⃣ Küçük başla\n2️⃣ 4 dk koş, 1 dk yürü\n3️⃣ Yalnız koşma\n\nİlk koşu 3 Ocak Pazar 09.30, Kalamış. Yeni başlayan grubumuz hazır 🧡\n\n\"Pazartesi başlıyorum\" diyen o arkadaşını etiketle 👇\nKayıt linki bio'da\n\n@orisecommunity\n\n#koşu #koşukulübü #yeniyıl #istanbulkoşu #oriserunclub"
+ },
+ {
+  "id": "hikaye-ozel-2026-12-30",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2026-12-29 20:00",
+  "dosya": "hikayeler/ozel-2026-12-30.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-01-03",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-02 10:00",
+  "dosya": "hikayeler/paz-2027-01-03.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-01-06",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-05 20:00",
+  "dosya": "hikayeler/car-2027-01-06.jpg"
+ },
+ {
+  "id": "hikaye-int-2027-01-08",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-07 19:00",
+  "dosya": "hikayeler/int-2027-01-08.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-01-10",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-09 10:00",
+  "dosya": "hikayeler/paz-2027-01-10.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-01-13",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-12 20:00",
+  "dosya": "hikayeler/car-2027-01-13.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-01-17",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-16 10:00",
+  "dosya": "hikayeler/paz-2027-01-17.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-01-20",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-19 20:00",
+  "dosya": "hikayeler/car-2027-01-20.jpg"
+ },
+ {
+  "id": "hikaye-int-2027-01-22",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-21 19:00",
+  "dosya": "hikayeler/int-2027-01-22.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-01-24",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-23 10:00",
+  "dosya": "hikayeler/paz-2027-01-24.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-01-27",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-26 20:00",
+  "dosya": "hikayeler/car-2027-01-27.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-01-31",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-01-30 10:00",
+  "dosya": "hikayeler/paz-2027-01-31.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-02-03",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-02 20:00",
+  "dosya": "hikayeler/car-2027-02-03.jpg"
+ },
+ {
+  "id": "hikaye-int-2027-02-05",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-04 19:00",
+  "dosya": "hikayeler/int-2027-02-05.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-02-07",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-06 10:00",
+  "dosya": "hikayeler/paz-2027-02-07.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-02-10",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-09 20:00",
+  "dosya": "hikayeler/car-2027-02-10.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-02-14",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-13 10:00",
+  "dosya": "hikayeler/paz-2027-02-14.jpg"
+ },
+ {
+  "id": "hikaye-car-2027-02-17",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-16 20:00",
+  "dosya": "hikayeler/car-2027-02-17.jpg"
+ },
+ {
+  "id": "hikaye-int-2027-02-19",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-18 19:00",
+  "dosya": "hikayeler/int-2027-02-19.jpg"
+ },
+ {
+  "id": "hikaye-paz-2027-02-21",
+  "tur": "hikaye",
+  "onay": true,
+  "saat": "2027-02-20 10:00",
+  "dosya": "hikayeler/paz-2027-02-21.jpg"
+ },
+ {
+  "id": "reels-5",
+  "onay": true,
+  "saat": "2027-01-04 19:00",
+  "dosya": "videolar/orise-reels-5.mp4",
+  "kapak_ms": 1700,
+  "aciklama": "Katılmıyorsan yaz, pistte konuşuruz 😏\n\nHer gün aynı yol, aynı tempo. Vücudun ezberledi. Haftada bir gün hızlan 🔥\n\n📍 8 Ocak Cuma 19.30, Kenan Onuk Pisti, Maltepe\nPiste giriş için online.spor.istanbul'dan üye olup seansını seç, kişiselleştirilmiş İstanbulkart'ını yanına al.\n\n\"Son tekrar\" deyip 5 tekrar daha yapan o arkadaşına gönder 👇\nKayıt linki bio'da\n\n@orisecommunity\n\n#koşu #interval #koşukulübü #istanbulkoşu #oriserunclub"
+ },
+ {
+  "id": "reels-6",
+  "onay": true,
+  "saat": "2027-01-08 13:00",
+  "dosya": "videolar/orise-reels-6.mp4",
+  "kapak_ms": 1270,
+  "aciklama": "En son hangi bahaneyi uydurdun? Dürüst ol, yaz 👇\n\nHava soğuk, dizim ağrıyor, ayakkabım yok... Koşu yarım saat, sen üç saattir ekrandasın 📱\n\nHer çarşamba 20.30'da buluşuyoruz. Hiç koşmadıysan da gel 🧡\nBunu bahane kralı arkadaşına gönder\nKayıt linki bio'da\n\n@orisecommunity\n\n#koşu #koşukulübü #bahane #istanbulkoşu #oriserunclub"
+ }
 ]
